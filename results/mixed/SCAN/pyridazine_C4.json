@@ -1,0 +1,20 @@
+{
+ "molecule": "pyridazine",
+ "site": "C4",
+ "atom_index": 4,
+ "xc": "SCAN",
+ "x2c": false,
+ "core_basis": "cc-pcvtz",
+ "rest_basis": "cc-pvdz",
+ "grid": 3,
+ "nao": 133,
+ "E_neutral": -264.20432883153364,
+ "E_ion": -253.4986013660246,
+ "BE_eV": 291.3176851082491,
+ "minus_eps_eV": 274.38536791185305,
+ "relaxation_eV": -16.93231719639607,
+ "initial_pop_on_atom": 0.9994249371960433,
+ "hole_refilled": 1.5533871665299966e-05,
+ "spin_on_atom": -1.2528061375809811,
+ "seconds": 120.7556209564209
+}

@@ -1,0 +1,3 @@
+SCF cycles, pyridine, RKS, cc-pVDZ, density fitting, grid level 3, conv_tol 1e-8, default guess
+AURORA cycles 10 E -248.01722127313099 converged True
+PBE cycles 10 E -247.98420860249792 converged True

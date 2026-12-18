@@ -1,0 +1,3 @@
+norm = 1.000000
+E_x(AURORA) = -0.30594 Eh   exact -0.31250 Eh   error +2.10 %
+E_c(AURORA) = -0.00635 Eh   E_c(PBE) = -0.00598 Eh   exact 0

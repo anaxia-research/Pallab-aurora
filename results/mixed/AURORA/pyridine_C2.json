@@ -1,0 +1,20 @@
+{
+ "molecule": "pyridine",
+ "site": "C2",
+ "atom_index": 1,
+ "xc": "AURORA",
+ "x2c": false,
+ "core_basis": "cc-pcvtz",
+ "rest_basis": "cc-pvdz",
+ "grid": 3,
+ "nao": 138,
+ "E_neutral": -248.02957767322994,
+ "E_ion": -237.36040028762568,
+ "BE_eV": 290.32310676663786,
+ "minus_eps_eV": 269.93248879541187,
+ "relaxation_eV": -20.390617971225993,
+ "initial_pop_on_atom": 0.998784254892386,
+ "hole_refilled": 8.971326489534664e-05,
+ "spin_on_atom": -1.1831476080315753,
+ "seconds": 274.87876415252686
+}
