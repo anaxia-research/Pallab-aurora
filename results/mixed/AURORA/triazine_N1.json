@@ -1,0 +1,20 @@
+{
+ "molecule": "triazine",
+ "site": "N1",
+ "atom_index": 0,
+ "xc": "AURORA",
+ "x2c": false,
+ "core_basis": "cc-pcvtz",
+ "rest_basis": "cc-pvdz",
+ "grid": 3,
+ "nao": 128,
+ "E_neutral": -280.1060772628133,
+ "E_ion": -265.236965597496,
+ "BE_eV": 404.60914065967467,
+ "minus_eps_eV": 381.21402370296124,
+ "relaxation_eV": -23.395116956713423,
+ "initial_pop_on_atom": 1.000999382377429,
+ "hole_refilled": 7.564220142946834e-05,
+ "spin_on_atom": -1.1220796747636028,
+ "seconds": 171.6860966682434
+}

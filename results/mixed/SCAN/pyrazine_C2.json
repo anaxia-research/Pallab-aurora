@@ -1,0 +1,20 @@
+{
+ "molecule": "pyrazine",
+ "site": "C2",
+ "atom_index": 1,
+ "xc": "SCAN",
+ "x2c": false,
+ "core_basis": "cc-pcvtz",
+ "rest_basis": "cc-pvdz",
+ "grid": 3,
+ "nao": 133,
+ "E_neutral": -264.2357790487805,
+ "E_ion": -253.51953028946602,
+ "BE_eV": 291.60398409779606,
+ "minus_eps_eV": 274.67657073986965,
+ "relaxation_eV": -16.92741335792641,
+ "initial_pop_on_atom": 0.9994773203999512,
+ "hole_refilled": 1.5251608157399535e-05,
+ "spin_on_atom": -1.2540790324712456,
+ "seconds": 204.05941224098206
+}

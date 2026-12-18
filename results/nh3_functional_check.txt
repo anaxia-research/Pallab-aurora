@@ -1,0 +1,10 @@
+NH3 N 1s Delta-SCF, cc-pCVTZ on N, cc-pVTZ on H, grid level 4, non-relativistic (eV):
+SCAN 405.344
+TPSS 405.328
+B3LYP 405.383
+AURORA 404.522
+PBE 404.475
+PBE with sfX2C-1e: 404.668 (relativistic correction +0.193)
+Basis check (PBE, H cc-pVDZ, grid 3): cc-pCVDZ 405.663, cc-pCVTZ 404.475 (grid 6: 404.475), cc-pCVQZ 404.463
+Hartree-Fock Delta-SCF: cc-pCVDZ 406.131, cc-pCVTZ 405.126, cc-pCVQZ 405.067
+Density fitting (aug_etb) vs exact Coulomb: identical to 1e-3 eV at cc-pCVDZ and cc-pCVTZ

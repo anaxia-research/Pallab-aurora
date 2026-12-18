@@ -1,0 +1,20 @@
+{
+ "molecule": "pyrimidine",
+ "site": "C5",
+ "atom_index": 6,
+ "xc": "PBE",
+ "x2c": false,
+ "core_basis": "cc-pcvtz",
+ "rest_basis": "cc-pvdz",
+ "grid": 3,
+ "nao": 133,
+ "E_neutral": -264.0301384321293,
+ "E_ion": -253.36750244982878,
+ "BE_eV": 290.14510611474975,
+ "minus_eps_eV": 269.6979895103275,
+ "relaxation_eV": -20.447116604422263,
+ "initial_pop_on_atom": 0.9990268256519317,
+ "hole_refilled": 8.931304910935369e-05,
+ "spin_on_atom": -1.1696794509470738,
+ "seconds": 84.27587580680847
+}
