@@ -3,6 +3,8 @@
 Code and data for the paper *Core-Level Binding Energies of Azines from the AURORA Meta-GGA*
 by Pallab Nandi, Deep Bhattacharjee and Ushashi Bhattacharya.
 
+The paper is on alphaXiv: [doi.org/10.83249/f3r7-3n42](https://doi.org/10.83249/f3r7-3n42).
+
 ## What is here
 
 | Path | Contents |
